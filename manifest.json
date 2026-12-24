@@ -2,11 +2,9 @@
   "name": "Executive Portal",
   "short_name": "Executive Portal",
   "start_url": "./",
-  "scope": "./",
   "display": "standalone",
-  "background_color": "#071d2b",
-  "theme_color": "#071d2b",
-  "description": "Synthetic-data demonstration of a modern executive finance portal PWA.",
+  "background_color": "#f2f5f9",
+  "theme_color": "#0b2345",
   "icons": [
     {
       "src": "./portal-pwa-icon.png",
@@ -16,8 +14,7 @@
     {
       "src": "./portal-pwa-icon.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     }
   ]
 }
