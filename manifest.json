@@ -1,1 +1,20 @@
-{"name":"Executive Portal","short_name":"Executive Portal","start_url":"./","display":"standalone","background_color":"#f2f5f9","theme_color":"#0b2345","icons":[{"src":"./portal-pwa-icon.png","sizes":"192x192","type":"image/png"},{"src":"./portal-pwa-icon.png","sizes":"512x512","type":"image/png"}]}
+{
+  "name": "Executive Portal",
+  "short_name": "Executive Portal",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f5f9",
+  "theme_color": "#0b2345",
+  "icons": [
+    {
+      "src": "./portal-pwa-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./portal-pwa-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
