@@ -1,0 +1,11 @@
+{
+  "name": "Innovo Executive Portal — Synthetic Test",
+  "short_name": "Innovo Portal",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071d2b",
+  "theme_color": "#071d2b",
+  "description": "Synthetic-data demonstration of the Innovo Executive Portal PWA.",
+  "icons": [{"src":"innovo-pwa-icon.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]
+}

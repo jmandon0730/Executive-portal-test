@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "years": [2021,2022,2023,2024,2025],
+  "group": {
+    "2021":{"revenue":392,"grossProfit":54,"netProfit":21,"cash":72,"equity":48,"assets":412,"liabilities":364,"opex":31,"opCF":18,"invCF":-6,"finCF":4,"re":39,"gpMargin":13.8,"npMargin":5.4,"roa":null,"roe":null,"currentRatio":1.02,"liabEquity":7.58},
+    "2022":{"revenue":518,"grossProfit":78,"netProfit":29,"cash":84,"equity":66,"assets":505,"liabilities":439,"opex":37,"opCF":31,"invCF":-12,"finCF":-7,"re":58,"gpMargin":15.1,"npMargin":5.6,"roa":6.3,"roe":52.2,"currentRatio":1.08,"liabEquity":6.65},
+    "2023":{"revenue":604,"grossProfit":92,"netProfit":24,"cash":118,"equity":79,"assets":641,"liabilities":562,"opex":44,"opCF":56,"invCF":-19,"finCF":-2,"re":71,"gpMargin":15.2,"npMargin":4.0,"roa":4.7,"roe":33.9,"currentRatio":1.18,"liabEquity":7.11},
+    "2024":{"revenue":978,"grossProfit":127,"netProfit":56,"cash":214,"equity":121,"assets":916,"liabilities":795,"opex":61,"opCF":9,"invCF":-11,"finCF":2,"re":112,"gpMargin":13.0,"npMargin":5.7,"roa":7.2,"roe":56.0,"currentRatio":1.21,"liabEquity":6.57},
+    "2025":{"revenue":1486,"grossProfit":193,"netProfit":74,"cash":329,"equity":187,"assets":1286,"liabilities":1099,"opex":99,"opCF":228,"invCF":-24,"finCF":-14,"re":183,"gpMargin":13.0,"npMargin":5.0,"roa":6.7,"roe":48.0,"currentRatio":1.24,"liabEquity":5.88}
+  },
+  "shareholderAccounts": [
+    {"name":"Bishoy Azmy","account":"IMS","currency":"AED","balance":642000,"opening":518000,"dividends":86000,"payments":-22000,"contributions":60000,"other":0,"closing":642000,"cumulativeDividends":214000},
+    {"name":"Mariam Azmy","account":"IMS","currency":"AED","balance":481000,"opening":409000,"dividends":92000,"payments":-51000,"contributions":31000,"other":0,"closing":481000,"cumulativeDividends":248000},
+    {"name":"Gratus Investment PTE Ltd","account":"IHL","currency":"GBP","balance":4920000,"opening":4580000,"dividends":540000,"payments":-310000,"contributions":110000,"other":0,"closing":4920000,"cumulativeDividends":1320000},
+    {"name":"Al Bayraq Investments LLC","account":"IMS","currency":"AED","balance":12860000,"opening":11520000,"dividends":610000,"payments":-190000,"contributions":900000,"other":20000,"closing":12860000,"cumulativeDividends":1860000},
+    {"name":"Al Bayraq Investments LLC","account":"IHL","currency":"GBP","balance":18200,"opening":15000,"dividends":4800,"payments":-2100,"contributions":500,"other":0,"closing":18200,"cumulativeDividends":9100}
+  ]
+}
