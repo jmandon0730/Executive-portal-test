@@ -9,10 +9,10 @@
     "2025":{"revenue":1486,"grossProfit":193,"netProfit":74,"cash":329,"equity":187,"assets":1286,"liabilities":1099,"opex":99,"opCF":228,"invCF":-24,"finCF":-14,"re":183,"gpMargin":13.0,"npMargin":5.0,"roa":6.7,"roe":48.0,"currentRatio":1.24,"liabEquity":5.88}
   },
   "shareholderAccounts": [
-    {"name":"Bishoy Azmy","account":"IMS","currency":"AED","balance":642000,"opening":518000,"dividends":86000,"payments":-22000,"contributions":60000,"other":0,"closing":642000,"cumulativeDividends":214000},
-    {"name":"Mariam Azmy","account":"IMS","currency":"AED","balance":481000,"opening":409000,"dividends":92000,"payments":-51000,"contributions":31000,"other":0,"closing":481000,"cumulativeDividends":248000},
-    {"name":"Gratus Investment PTE Ltd","account":"IHL","currency":"GBP","balance":4920000,"opening":4580000,"dividends":540000,"payments":-310000,"contributions":110000,"other":0,"closing":4920000,"cumulativeDividends":1320000},
-    {"name":"Al Bayraq Investments LLC","account":"IMS","currency":"AED","balance":12860000,"opening":11520000,"dividends":610000,"payments":-190000,"contributions":900000,"other":20000,"closing":12860000,"cumulativeDividends":1860000},
-    {"name":"Al Bayraq Investments LLC","account":"IHL","currency":"GBP","balance":18200,"opening":15000,"dividends":4800,"payments":-2100,"contributions":500,"other":0,"closing":18200,"cumulativeDividends":9100}
+    {"name":"Shareholder A","account":"IMS","currency":"AED","balance":642000,"opening":518000,"dividends":86000,"payments":-22000,"contributions":60000,"other":0,"closing":642000,"cumulativeDividends":214000},
+    {"name":"Shareholder B","account":"IMS","currency":"AED","balance":481000,"opening":409000,"dividends":92000,"payments":-51000,"contributions":31000,"other":0,"closing":481000,"cumulativeDividends":248000},
+    {"name":"Shareholder C","account":"IHL","currency":"GBP","balance":4920000,"opening":4580000,"dividends":540000,"payments":-310000,"contributions":110000,"other":0,"closing":4920000,"cumulativeDividends":1320000},
+    {"name":"Shareholder D","account":"IMS","currency":"AED","balance":12860000,"opening":11520000,"dividends":610000,"payments":-190000,"contributions":900000,"other":20000,"closing":12860000,"cumulativeDividends":1860000},
+    {"name":"Shareholder D","account":"IHL","currency":"GBP","balance":18200,"opening":15000,"dividends":4800,"payments":-2100,"contributions":500,"other":0,"closing":18200,"cumulativeDividends":9100}
   ]
 }

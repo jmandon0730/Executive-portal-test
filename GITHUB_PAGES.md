@@ -1,4 +1,4 @@
-# Innovo Executive Portal v0.5 - GitHub Pages Test
+# Executive Portal v0.5 - GitHub Pages Test
 
 This package is a public-test build using fully synthetic data.
 
@@ -13,5 +13,5 @@ This package is a public-test build using fully synthetic data.
 
 ## Important
 - This build contains fictional data only.
-- Do not replace the synthetic data with Innovo financial or shareholder information in a public repository.
+- Do not replace the synthetic data with company financial or shareholder information in a public repository.
 - Production use requires secure hosting, authentication, authorization and a controlled data source.
